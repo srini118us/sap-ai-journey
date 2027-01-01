@@ -1,0 +1,4 @@
+# Files made by running the advisor or the jl tool
+reports/
+build/
+.build

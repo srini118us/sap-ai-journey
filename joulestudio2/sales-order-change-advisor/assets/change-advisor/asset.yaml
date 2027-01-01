@@ -1,0 +1,40 @@
+# Made with SAP's jl command-line tool (version 1.1.0), values unchanged.
+# It describes a server on port 5000 that answers at /.well-known/agent.json.
+# That server isn't written yet, so this can't be deployed. See README.md.
+apiVersion: asset.sap/v1
+kind: Asset
+
+metadata:
+  name: change-advisor
+  version: 1.0.0
+
+type: agent
+
+provides:
+  apis:
+    - name: change-advisor
+      kind: a2a
+      ordId: customer.build:apiResource:sales-order-change-advisor.change-advisor:v1
+
+container:
+  buildPath: .
+  port: 5000
+
+probes:
+  startup:
+    path: /.well-known/agent.json
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 18
+  liveness:
+    path: /.well-known/agent.json
+    initialDelaySeconds: 15
+    periodSeconds: 10
+    timeoutSeconds: 5
+    failureThreshold: 3
+  readiness:
+    path: /.well-known/agent.json
+    initialDelaySeconds: 5
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 3

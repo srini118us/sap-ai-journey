@@ -1,0 +1,9 @@
+# Made with SAP's jl command-line tool (version 1.1.0). Not ready to deploy: see README.md.
+apiVersion: solution.sap/v1
+kind: Solution
+metadata:
+  name: sales-order-change-advisor
+  version: 1.0.0
+  description: Compares two snapshots of a sales order and flags changes for review.
+assets:
+  - ref: ./assets/change-advisor/asset.yaml
