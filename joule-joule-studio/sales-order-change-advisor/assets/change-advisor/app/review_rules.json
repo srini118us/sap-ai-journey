@@ -1,0 +1,6 @@
+{
+  "quantity_change_percent": 10,
+  "requested_date_earlier_days": 7,
+  "unit_cost_change_percent": 5,
+  "distant_date_years": 2
+}
