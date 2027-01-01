@@ -1,6 +1,6 @@
 # Made with SAP's jl command-line tool (version 1.1.0), values unchanged.
 # It describes a server on port 5000 that answers at /.well-known/agent.json.
-# That server isn't written yet, so this can't be deployed. See README.md.
+# That server is app/server.py. It has run only on a PC, never in Joule Studio. See README.md.
 apiVersion: asset.sap/v1
 kind: Asset
 
