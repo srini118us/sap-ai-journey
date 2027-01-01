@@ -1,0 +1,347 @@
+{
+  "A_SalesOrder": {
+    "d": {
+      "results": [
+        {
+          "__metadata": {
+            "id": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('3842')",
+            "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('3842')",
+            "type": "API_SALES_ORDER_SRV.A_SalesOrderType",
+            "etag": "W/\"datetimeoffset'2027-01-01T12%3A22%3A15.3425090Z'\""
+          },
+          "SalesOrder": "3842",
+          "SalesOrderType": "OR",
+          "SalesOrganization": "1710",
+          "DistributionChannel": "10",
+          "OrganizationDivision": "00",
+          "SalesGroup": "170",
+          "SalesOffice": "170",
+          "SalesDistrict": "US0001",
+          "SoldToParty": "17100001",
+          "CreationDate": "/Date(1604448000000)/",
+          "CreatedByUser": "MASKED_USER",
+          "LastChangeDate": "/Date(1798761600000)/",
+          "SenderBusinessSystemName": "",
+          "ExternalDocumentID": "",
+          "LastChangeDateTime": "/Date(1798806135342+0000)/",
+          "ExternalDocLastChangeDateTime": null,
+          "PurchaseOrderByCustomer": "4364",
+          "PurchaseOrderByShipToParty": "",
+          "CustomerPurchaseOrderType": "",
+          "CustomerPurchaseOrderDate": "/Date(1604448000000)/",
+          "SalesOrderDate": "/Date(1604448000000)/",
+          "TotalNetAmount": "1200.00",
+          "OverallDeliveryStatus": "A",
+          "TotalBlockStatus": "",
+          "OverallOrdReltdBillgStatus": "A",
+          "OverallSDDocReferenceStatus": "",
+          "TransactionCurrency": "USD",
+          "SDDocumentReason": "",
+          "PricingDate": "/Date(1604448000000)/",
+          "PriceDetnExchangeRate": "1.00000",
+          "PaymentGuaranteeProcedure": "000002",
+          "BillingPlan": "",
+          "RequestedDeliveryDate": "/Date(1801180800000)/",
+          "ShippingCondition": "01",
+          "CompleteDeliveryIsDefined": false,
+          "ShippingType": "",
+          "HeaderBillingBlockReason": "",
+          "DeliveryBlockReason": "",
+          "DeliveryDateTypeRule": "",
+          "IncotermsClassification": "EXW",
+          "IncotermsTransferLocation": "Palo Alto",
+          "IncotermsLocation1": "Palo Alto",
+          "IncotermsLocation2": "",
+          "IncotermsVersion": "",
+          "CustomerPriceGroup": "02",
+          "PriceListType": "",
+          "CustomerPaymentTerms": "0004",
+          "PaymentMethod": "",
+          "FixedValueDate": null,
+          "AssignmentReference": "",
+          "ReferenceSDDocument": "",
+          "ReferenceSDDocumentCategory": "",
+          "AccountingDocExternalReference": "",
+          "CustomerAccountAssignmentGroup": "01",
+          "AccountingExchangeRate": "0.00000",
+          "CorrespncExternalReference": "",
+          "SlsDocSo2PLastContactPersnName": "",
+          "SlsDocSo2PLstCntctPersnTelNmbr": "MASKED_PHONE",
+          "POCorrespncExternalReference": "",
+          "CustomerConditionGroup1": "",
+          "CustomerConditionGroup2": "",
+          "CustomerConditionGroup3": "",
+          "CustomerConditionGroup4": "",
+          "CustomerConditionGroup5": "",
+          "CustomerGroup": "01",
+          "AdditionalCustomerGroup1": "",
+          "AdditionalCustomerGroup2": "",
+          "AdditionalCustomerGroup3": "",
+          "AdditionalCustomerGroup4": "",
+          "AdditionalCustomerGroup5": "",
+          "SlsDocIsRlvtForProofOfDeliv": false,
+          "CustomerTaxClassification1": "",
+          "CustomerTaxClassification2": "",
+          "CustomerTaxClassification3": "",
+          "CustomerTaxClassification4": "",
+          "CustomerTaxClassification5": "",
+          "CustomerTaxClassification6": "",
+          "CustomerTaxClassification7": "",
+          "CustomerTaxClassification8": "",
+          "CustomerTaxClassification9": "",
+          "TaxDepartureCountry": "",
+          "VATRegistrationCountry": "",
+          "SalesOrderApprovalReason": "",
+          "SalesDocApprovalStatus": "",
+          "OverallSDProcessStatus": "A",
+          "TotalCreditCheckStatus": "",
+          "OverallTotalDeliveryStatus": "A",
+          "OverallSDDocumentRejectionSts": "A",
+          "BillingDocumentDate": "/Date(1801180800000)/",
+          "ContractAccount": "",
+          "AdditionalValueDays": "0",
+          "CustomerPurchaseOrderSuplmnt": "",
+          "ServicesRenderedDate": null,
+          "ZZ1_Surcharge_req06_SDH": "0.00",
+          "ZZ1_PriorityClass_rq06_SDH": "",
+          "ZZ1_GrossMargins_SDH": "0.00",
+          "ZZ1_GrossMargins_SDHC": "",
+          "to_BillingPlan": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('3842')/to_BillingPlan"
+            }
+          },
+          "to_Item": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('3842')/to_Item"
+            }
+          },
+          "to_Partner": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('3842')/to_Partner"
+            }
+          },
+          "to_PaymentPlanItemDetails": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('3842')/to_PaymentPlanItemDetails"
+            }
+          },
+          "to_PrecedingProcFlowDoc": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('3842')/to_PrecedingProcFlowDoc"
+            }
+          },
+          "to_PricingElement": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('3842')/to_PricingElement"
+            }
+          },
+          "to_RelatedObject": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('3842')/to_RelatedObject"
+            }
+          },
+          "to_SubsequentProcFlowDoc": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('3842')/to_SubsequentProcFlowDoc"
+            }
+          },
+          "to_Text": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('3842')/to_Text"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "A_SalesOrderItem": {
+    "d": {
+      "results": [
+        {
+          "__metadata": {
+            "id": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderItem(SalesOrder='3842',SalesOrderItem='10')",
+            "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderItem(SalesOrder='3842',SalesOrderItem='10')",
+            "type": "API_SALES_ORDER_SRV.A_SalesOrderItemType"
+          },
+          "SalesOrder": "3842",
+          "SalesOrderItem": "10",
+          "HigherLevelItem": "0",
+          "HigherLevelItemUsage": "",
+          "SalesOrderItemCategory": "CBTA",
+          "SalesOrderItemText": "FIN227,MTO,PD,SerialNo",
+          "PurchaseOrderByCustomer": "4364",
+          "PurchaseOrderByShipToParty": "",
+          "UnderlyingPurchaseOrderItem": "",
+          "ExternalItemID": "",
+          "Material": "FG227",
+          "OriginallyRequestedMaterial": "FG227",
+          "MaterialByCustomer": "",
+          "PricingDate": "/Date(1604448000000)/",
+          "PricingReferenceMaterial": "",
+          "BillingPlan": "",
+          "RequestedQuantity": "12",
+          "RequestedQuantityUnit": "PC",
+          "RequestedQuantitySAPUnit": "ST",
+          "RequestedQuantityISOUnit": "PCE",
+          "OrderQuantityUnit": "PC",
+          "OrderQuantitySAPUnit": "ST",
+          "OrderQuantityISOUnit": "PCE",
+          "ConfdDelivQtyInOrderQtyUnit": "12",
+          "ItemGrossWeight": "88.800",
+          "ItemNetWeight": "60.000",
+          "ItemWeightUnit": "KG",
+          "ItemWeightSAPUnit": "KG",
+          "ItemWeightISOUnit": "KGM",
+          "ItemVolume": "0.000",
+          "ItemVolumeUnit": "",
+          "ItemVolumeSAPUnit": "",
+          "ItemVolumeISOUnit": "",
+          "TransactionCurrency": "USD",
+          "NetAmount": "1200.00",
+          "TotalSDDocReferenceStatus": "",
+          "SDDocReferenceStatus": "",
+          "MaterialSubstitutionReason": "",
+          "MaterialGroup": "L004",
+          "MaterialPricingGroup": "",
+          "AdditionalMaterialGroup1": "",
+          "AdditionalMaterialGroup2": "",
+          "AdditionalMaterialGroup3": "",
+          "AdditionalMaterialGroup4": "",
+          "AdditionalMaterialGroup5": "",
+          "BillingDocumentDate": "/Date(1801180800000)/",
+          "ContractAccount": "",
+          "AdditionalValueDays": "0",
+          "ServicesRenderedDate": null,
+          "Batch": "",
+          "ProductionPlant": "1710",
+          "OriginalPlant": "",
+          "AltvBsdConfSubstitutionStatus": "",
+          "StorageLocation": "",
+          "DeliveryGroup": "0",
+          "ShippingPoint": "1710",
+          "ShippingType": "",
+          "DeliveryPriority": "0",
+          "DeliveryDateQuantityIsFixed": false,
+          "DeliveryDateTypeRule": "",
+          "IncotermsClassification": "EXW",
+          "IncotermsTransferLocation": "Palo Alto",
+          "IncotermsLocation1": "Palo Alto",
+          "IncotermsLocation2": "",
+          "TaxAmount": "48.00",
+          "ProductTaxClassification1": "1",
+          "ProductTaxClassification2": "",
+          "ProductTaxClassification3": "",
+          "ProductTaxClassification4": "",
+          "ProductTaxClassification5": "",
+          "ProductTaxClassification6": "",
+          "ProductTaxClassification7": "",
+          "ProductTaxClassification8": "",
+          "ProductTaxClassification9": "",
+          "MatlAccountAssignmentGroup": "03",
+          "CostAmount": "227.04",
+          "CustomerPaymentTerms": "0004",
+          "FixedValueDate": null,
+          "CustomerGroup": "01",
+          "SalesDocumentRjcnReason": "",
+          "ItemBillingBlockReason": "",
+          "SlsDocIsRlvtForProofOfDeliv": false,
+          "WBSElement": "",
+          "ProfitCenter": "YB110",
+          "AccountingExchangeRate": "0.00000",
+          "ReferenceSDDocument": "",
+          "ReferenceSDDocumentItem": "0",
+          "CorrespncExternalReference": "",
+          "POCorrespncExternalReference": "",
+          "CustomerConditionGroup1": "",
+          "CustomerConditionGroup2": "",
+          "CustomerConditionGroup3": "",
+          "CustomerConditionGroup4": "",
+          "CustomerConditionGroup5": "",
+          "SDProcessStatus": "A",
+          "DeliveryStatus": "A",
+          "OrderRelatedBillingStatus": "A",
+          "Subtotal1Amount": "1200.00",
+          "Subtotal2Amount": "1200.00",
+          "Subtotal3Amount": "1200.00",
+          "Subtotal4Amount": "0.00",
+          "Subtotal5Amount": "0.00",
+          "Subtotal6Amount": "0.00",
+          "RequirementSegment": "",
+          "to_BillingPlan": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderItem(SalesOrder='3842',SalesOrderItem='10')/to_BillingPlan"
+            }
+          },
+          "to_Partner": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderItem(SalesOrder='3842',SalesOrderItem='10')/to_Partner"
+            }
+          },
+          "to_PrecedingProcFlowDocItem": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderItem(SalesOrder='3842',SalesOrderItem='10')/to_PrecedingProcFlowDocItem"
+            }
+          },
+          "to_PricingElement": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderItem(SalesOrder='3842',SalesOrderItem='10')/to_PricingElement"
+            }
+          },
+          "to_RelatedObject": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderItem(SalesOrder='3842',SalesOrderItem='10')/to_RelatedObject"
+            }
+          },
+          "to_SalesOrder": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderItem(SalesOrder='3842',SalesOrderItem='10')/to_SalesOrder"
+            }
+          },
+          "to_ScheduleLine": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderItem(SalesOrder='3842',SalesOrderItem='10')/to_ScheduleLine"
+            }
+          },
+          "to_SubsequentProcFlowDocItem": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderItem(SalesOrder='3842',SalesOrderItem='10')/to_SubsequentProcFlowDocItem"
+            }
+          },
+          "to_Text": {
+            "__deferred": {
+              "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderItem(SalesOrder='3842',SalesOrderItem='10')/to_Text"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "A_SalesOrderScheduleLine": {
+    "d": {
+      "results": [
+        {
+          "__metadata": {
+            "id": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderScheduleLine(SalesOrder='3842',SalesOrderItem='10',ScheduleLine='1')",
+            "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderScheduleLine(SalesOrder='3842',SalesOrderItem='10',ScheduleLine='1')",
+            "type": "API_SALES_ORDER_SRV.A_SalesOrderScheduleLineType"
+          },
+          "SalesOrder": "3842",
+          "SalesOrderItem": "10",
+          "ScheduleLine": "1",
+          "RequestedDeliveryDate": "/Date(1801180800000)/",
+          "ConfirmedDeliveryDate": "/Date(1801180800000)/",
+          "OrderQuantityUnit": "PC",
+          "OrderQuantitySAPUnit": "ST",
+          "OrderQuantityISOUnit": "PCE",
+          "ScheduleLineOrderQuantity": "12",
+          "ConfdOrderQtyByMatlAvailCheck": "12",
+          "DeliveredQtyInOrderQtyUnit": "0",
+          "OpenConfdDelivQtyInOrdQtyUnit": "12",
+          "CorrectedQtyInOrderQtyUnit": "12",
+          "DelivBlockReasonForSchedLine": ""
+        }
+      ]
+    }
+  }
+}
