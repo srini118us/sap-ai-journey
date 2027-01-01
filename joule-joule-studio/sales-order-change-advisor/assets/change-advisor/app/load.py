@@ -15,6 +15,12 @@ READS = ("A_SalesOrder", "A_SalesOrderItem", "A_SalesOrderScheduleLine")
 SAP_DATE = re.compile(r"/Date\((-?\d+)([+-]\d{4})?\)/")
 EPOCH = datetime(1970, 1, 1, tzinfo=timezone.utc)
 
+# Fields the report lists under "also changed". They are kept as SAP sent them,
+# never checked and never flagged.
+BACKGROUND = ("BillingDocumentDate", "TaxAmount", "ItemGrossWeight", "ItemNetWeight",
+              "Subtotal1Amount", "Subtotal2Amount", "Subtotal3Amount",
+              "Subtotal4Amount", "Subtotal5Amount", "Subtotal6Amount")
+
 
 class SnapshotError(Exception):
     """The snapshot can't be used. The message says why."""
@@ -64,6 +70,7 @@ def load_snapshot(path):
         "currency": optional(header, "TransactionCurrency", "the order header", notes),
         "net_total": number(header, "TotalNetAmount", "the order header", notes),
         "requested_date": day(header, "RequestedDeliveryDate", "the order header", notes),
+        "background": background(header),
         "items": {},
     }
 
@@ -82,6 +89,7 @@ def load_snapshot(path):
             "currency": optional(row, "TransactionCurrency", where, notes),
             "cost": number(row, "CostAmount", where, notes),
             "rejection_reason": optional(row, "SalesDocumentRjcnReason", where, notes),
+            "background": background(row),
             "schedule": [],
         }
 
@@ -143,6 +151,10 @@ def optional(row, field, where, notes):
         notes.append(f"{where} has no {field}, so it is unknown.")
         return None
     return row[field]
+
+
+def background(row):
+    return {field: row[field] for field in BACKGROUND if field in row}
 
 
 def number(row, field, where, notes):
