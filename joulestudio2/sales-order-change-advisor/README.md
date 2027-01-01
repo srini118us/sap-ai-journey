@@ -2,14 +2,15 @@
 
 Compares two saved versions of one SAP sales order. It lists what changed, flags the changes a person should look at, and writes a short report.
 
-The comparing, calculating and flagging are done by fixed rules in Python, not by an AI model. You can use them in two ways:
+The comparing, calculating and flagging are done by fixed rules in Python, not by an AI model. You can use them in three ways:
 
 | | What it does | AI model | SAP connection |
 |---|---|---|---|
 | **Joule Work Desktop skill** | Joule reads the current order from SAP, then runs the Python files | Joule | Yes, read-only |
 | **Command line** | Compares two saved files. LangGraph runs the steps in order | None | None |
+| **A2A server**, a pro-code project for Joule Studio's `jl` tool | Other software sends an order number and gets the report. Uses saved files and the same LangGraph steps | None | None |
 
-Neither one changes an order. This is a learning project, not a production tool.
+None of them changes an order. This is a learning project, not a production tool.
 
 ## The Joule Work Desktop skill
 
@@ -89,6 +90,55 @@ To run the tests, including the ones for the skill's zip:
 .venv\Scripts\python.exe -m pytest assets\change-advisor
 ```
 
+## The A2A server
+
+```mermaid
+flowchart LR
+    A[Other software] -- order number --> B[server.py]
+    B --> C[The four steps above]
+    C -- report --> A
+```
+
+A2A is a protocol for programs that talk to agents. The server publishes an *agent card*, which says what it does and how to ask. Then it answers messages.
+
+**It is not an AI agent.** A2A and `jl` call any such program an agent. This one looks for an order number in the message, ignores the rest, and returns the report. "Can we still deliver order 3842?" and "What changed on order 3842?" get the same answer.
+
+### Try it
+
+Install the requirements as above. Then start the server, from this folder:
+
+```powershell
+.venv\Scripts\python.exe assets\change-advisor\app\server.py
+```
+
+Open http://localhost:5000/.well-known/agent-card.json in a browser to see the card. In a second window, ask a question:
+
+```powershell
+.venv\Scripts\python.exe assets\change-advisor\app\client.py "What changed on order 3842?"
+```
+
+The server accepts requests only from your own computer. It has no sign-in, so don't open it to a network. It can compare the orders in `snapshots`: one folder per order, with one `-before-` and one `-after-` file.
+
+The [expected answers](assets/change-advisor/tests/expected_server_answers.md) and the [expected card](assets/change-advisor/tests/expected_agent_card.json) were written before the server's code, and the tests compare the server with them.
+
+### What `jl` does here
+
+`jl` is SAP's command-line tool for Joule Studio projects. It made `solution.yaml` and `asset.yaml`, which describe the project. It also checks the project and packs it into a zip:
+
+```powershell
+jl solution validate
+jl solution build
+```
+
+The Python code is not from SAP's agent template. The server uses the open-source [A2A package for Python](https://github.com/a2aproject/a2a-python).
+
+**Nothing here has been deployed to Joule Studio.** Passing the check doesn't show that it could be: the check also passes for an agent without any code. Two things are known to be missing for real use:
+
+- The zip doesn't include the order files, so a deployed copy would answer that it has none.
+- There is no sign-in.
+
+The container file, `assets/change-advisor/Dockerfile`, was tried once on Linux with the order files mounted, and returned the expected report.
+
 ## What gets flagged
 
 These limits are in `assets/change-advisor/app/review_rules.json`, so you can change them without touching code:
@@ -119,13 +169,3 @@ Order 3842 is demo data from a lab system. Its quantity and date were changed by
 - Whether there is enough stock or production capacity. It only repeats what SAP confirmed.
 - Why something changed. In the demo, the cost per piece rose, and the snapshots don't show the reason.
 - Anything that needs currency or unit conversion. It says "not comparable" instead.
-
-## Joule Studio
-
-`solution.yaml` and `asset.yaml` were made with `jl`, SAP's Joule Studio command-line tool, and pass its offline check:
-
-```powershell
-jl solution validate
-```
-
-**This does not mean it can be deployed.** The check looks at the two description files, and it also passes for an empty agent. `asset.yaml` describes an agent that other software can call over A2A, SAP's choice of protocol for talking to agents. The server that would answer those calls is not written yet. Nothing here has been deployed to Joule Studio. The Joule Work Desktop skill doesn't need it.

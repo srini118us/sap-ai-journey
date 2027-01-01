@@ -1,0 +1,32 @@
+{
+  "name": "change-advisor",
+  "description": "Compares two saved versions of an SAP sales order with fixed rules and returns a report of what changed and what to review. It uses no AI model, has no SAP connection and never changes an order.",
+  "version": "1.0.0",
+  "url": "http://localhost:5000/",
+  "protocolVersion": "0.3.0",
+  "preferredTransport": "JSONRPC",
+  "capabilities": {
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/markdown"
+  ],
+  "skills": [
+    {
+      "id": "compare-order",
+      "name": "Compare a sales order",
+      "description": "Send a message with one sales order number. The answer is the change report for that order, if its before and after files are saved.",
+      "tags": [
+        "sales order",
+        "change review",
+        "read-only"
+      ],
+      "examples": [
+        "What changed on order 3842?"
+      ]
+    }
+  ]
+}
